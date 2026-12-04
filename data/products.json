@@ -1,0 +1,201 @@
+[
+  {
+    "id": "phone-1",
+    "name": "iPhone 16 Pro Max 256GB",
+    "brand": "Apple",
+    "price": 1299,
+    "oldPrice": 1399,
+    "badge": "Хит продаж",
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=80",
+    "storage": "256 GB",
+    "ram": "8 GB",
+    "display": "6.9\" LTPO Super Retina XDR 120Hz",
+    "camera": "48 Мп + 48 Мп + 12 Мп (5x Zoom)",
+    "battery": "4685 мАч",
+    "description": "Титановый корпус нового поколения, чип A18 Pro и профессиональная система камер для 4K 120fps съемки.",
+    "comments": [
+      {
+        "id": "c-101",
+        "author": "Азизбек",
+        "rating": 5,
+        "date": "2026-11-28",
+        "text": "Камера просто космос, титан ощущается в руке невероятно. Доставили за 2 часа!"
+      },
+      {
+        "id": "c-102",
+        "author": "Мадина",
+        "rating": 5,
+        "date": "2026-12-01",
+        "text": "Батарея держит полтора дня активной работы. Оригинал, проверила по серийнику."
+      }
+    ]
+  },
+  {
+    "id": "phone-2",
+    "name": "Samsung Galaxy S25 Ultra",
+    "brand": "Samsung",
+    "price": 1199,
+    "oldPrice": 1349,
+    "badge": "Новинка",
+    "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=900&q=80",
+    "storage": "512 GB",
+    "ram": "12 GB",
+    "display": "6.8\" Dynamic AMOLED 2X 120Hz",
+    "camera": "200 Мп + 50 Мп + 50 Мп + 10 Мп",
+    "battery": "5000 мАч",
+    "description": "Флагман со стилусом S Pen, антибликовым стеклом Gorilla Armor и встроенным Galaxy AI.",
+    "comments": [
+      {
+        "id": "c-201",
+        "author": "Тимур",
+        "rating": 5,
+        "date": "2026-11-25",
+        "text": "Экран на солнце вообще не бликует, зум 100x реально выручает."
+      }
+    ]
+  },
+  {
+    "id": "phone-3",
+    "name": "Xiaomi 15 Ultra Leica Edition",
+    "brand": "Xiaomi",
+    "price": 999,
+    "oldPrice": 1099,
+    "badge": "Топ камера",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=80",
+    "storage": "512 GB",
+    "ram": "16 GB",
+    "display": "6.73\" AMOLED LTPO 120Hz",
+    "camera": "50 Мп 1\" Leica + 200 Мп Periscope",
+    "battery": "5500 мАч",
+    "description": "Оптика Leica Summilux, дюймовый сенсор и сверхбыстрая зарядка 90W в комплекте.",
+    "comments": [
+      {
+        "id": "c-301",
+        "author": "Сардор",
+        "rating": 5,
+        "date": "2026-11-30",
+        "text": "Портреты как на зеркалку, зарядка до 100% занимает меньше получаса."
+      }
+    ]
+  },
+  {
+    "id": "phone-4",
+    "name": "Google Pixel 9 Pro XL",
+    "brand": "Google",
+    "price": 949,
+    "oldPrice": 1049,
+    "badge": "Pure AI",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80",
+    "storage": "256 GB",
+    "ram": "16 GB",
+    "display": "6.8\" Super Actua OLED 120Hz",
+    "camera": "50 Мп + 48 Мп + 48 Мп",
+    "battery": "5060 мАч",
+    "description": "Чистый Android, 7 лет обновлений и умная обработка фотографий от Google Tensor.",
+    "comments": [
+      {
+        "id": "c-401",
+        "author": "Екатерина",
+        "rating": 5,
+        "date": "2026-11-22",
+        "text": "Лучшая ночная съемка, интерфейс летает без единого лага."
+      }
+    ]
+  },
+  {
+    "id": "phone-5",
+    "name": "OnePlus 13 Glacial White",
+    "brand": "OnePlus",
+    "price": 829,
+    "oldPrice": 899,
+    "badge": "Выбор редакции",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=900&q=80",
+    "storage": "256 GB",
+    "ram": "12 GB",
+    "display": "6.82\" ProXDR 2K 120Hz",
+    "camera": "50 Мп Hasselblad Triple",
+    "battery": "6000 мАч",
+    "description": "Кремний-углеродный аккумулятор 6000 мАч и рекордная производительность для игр.",
+    "comments": [
+      {
+        "id": "c-501",
+        "author": "Даниил",
+        "rating": 4,
+        "date": "2026-11-29",
+        "text": "Автономность феноменальная, OxygenOS очень плавная."
+      }
+    ]
+  },
+  {
+    "id": "phone-6",
+    "name": "Samsung Galaxy Z Fold 6",
+    "brand": "Samsung",
+    "price": 1599,
+    "oldPrice": 1799,
+    "badge": "Premium",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=900&q=80",
+    "storage": "512 GB",
+    "ram": "12 GB",
+    "display": "7.6\" Foldable Dynamic AMOLED 2X",
+    "camera": "50 Мп + 12 Мп + 10 Мп",
+    "battery": "4400 мАч",
+    "description": "Складной смартфон-планшет для многозадачности, работы с документами и кино в кармане.",
+    "comments": [
+      {
+        "id": "c-601",
+        "author": "Олег",
+        "rating": 5,
+        "date": "2026-12-02",
+        "text": "После складного экрана на обычный уже не хочется возвращаться."
+      }
+    ]
+  },
+  {
+    "id": "phone-7",
+    "name": "Nothing Phone (3) Cyber",
+    "brand": "Nothing",
+    "price": 679,
+    "oldPrice": 749,
+    "badge": "Дизайн",
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?auto=format&fit=crop&w=900&q=80",
+    "storage": "256 GB",
+    "ram": "12 GB",
+    "display": "6.7\" Flexible OLED 120Hz",
+    "camera": "50 Мп + 50 Мп",
+    "battery": "5000 мАч",
+    "description": "Фирменный прозрачный корпус с Glyph-подсветкой и минималистичной Nothing OS.",
+    "comments": [
+      {
+        "id": "c-701",
+        "author": "Алина",
+        "rating": 5,
+        "date": "2026-11-20",
+        "text": "Все спрашивают, что это за телефон! Очень стильный и легкий."
+      }
+    ]
+  },
+  {
+    "id": "phone-8",
+    "name": "iPhone 16 Plus Ultramarine",
+    "brand": "Apple",
+    "price": 899,
+    "oldPrice": 979,
+    "badge": "Скидка -8%",
+    "image": "https://images.unsplash.com/photo-1574755393849-623942496936?auto=format&fit=crop&w=900&q=80",
+    "storage": "128 GB",
+    "ram": "8 GB",
+    "display": "6.7\" Super Retina XDR",
+    "camera": "48 Мп Fusion + 12 Мп",
+    "battery": "4674 мАч",
+    "description": "Большой яркий экран, кнопка управления камерой Camera Control и насыщенный ультрамариновый цвет.",
+    "comments": [
+      {
+        "id": "c-801",
+        "author": "Рустам",
+        "rating": 5,
+        "date": "2026-12-03",
+        "text": "Цвет вживую невероятный, брал в подарок — восторг."
+      }
+    ]
+  }
+]

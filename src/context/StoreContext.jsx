@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { DEFAULT_PRODUCTS } from '../data/defaultProducts'
 import { StoreContext } from './storeContextCore'
+import { getTranslation } from '../i18n'
 
 const STORAGE_KEY = 'telefomagazin_products_v1'
 const CART_KEY = 'telefomagazin_cart_v1'
@@ -29,6 +30,25 @@ export function StoreProvider({ children }) {
     const [products, setProducts] = useState(readLocalProducts)
     const [apiMode, setApiMode] = useState('checking')
     const [loading, setLoading] = useState(true)
+    const [theme, setThemeState] = useState(() => localStorage.getItem('telefomagazin_theme') || 'dark')
+    const [language, setLanguageState] = useState(() => localStorage.getItem('telefomagazin_language') || 'ru')
+
+    useEffect(() => {
+        document.documentElement.dataset.theme = theme
+        document.documentElement.lang = language
+        localStorage.setItem('telefomagazin_theme', theme)
+        localStorage.setItem('telefomagazin_language', language)
+    }, [theme, language])
+
+    const setTheme = useCallback((nextTheme) => {
+        setThemeState(nextTheme)
+    }, [])
+
+    const setLanguage = useCallback((nextLanguage) => {
+        setLanguageState(nextLanguage)
+    }, [])
+
+    const t = useCallback((key) => getTranslation(language, key), [language])
 
     const [isAdmin, setIsAdmin] = useState(() => {
         try {
@@ -322,6 +342,11 @@ export function StoreProvider({ children }) {
 
     const value = {
         products,
+        theme,
+        setTheme,
+        language,
+        setLanguage,
+        t,
         loading,
         apiMode,
         isAdmin,

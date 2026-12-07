@@ -3,15 +3,15 @@ import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { useStore } from '../context/storeContextCore'
 
 const NAV_ITEMS = [
-    { to: '/', label: 'Главная' },
-    { to: '/catalog', label: 'Каталог' },
-    { to: '/deals', label: 'Акции' },
-    { to: '/about', label: 'О нас' },
-    { to: '/contact', label: 'Контакты' },
+    { to: '/', labelKey: 'home' },
+    { to: '/catalog', labelKey: 'catalog' },
+    { to: '/deals', labelKey: 'deals' },
+    { to: '/about', labelKey: 'about' },
+    { to: '/contact', labelKey: 'contact' },
 ]
 
 export function Navbar() {
-    const { isAdmin, logout, openLoginModal, openCart, cartCount } = useStore()
+    const { isAdmin, logout, openLoginModal, openCart, cartCount, theme, setTheme, language, setLanguage, t } = useStore()
     const [mobileOpen, setMobileOpen] = useState(false)
     const navigate = useNavigate()
 
@@ -128,6 +128,38 @@ export function Navbar() {
           padding: 10px 12px;
         }
 
+        .preference-controls {
+          display: flex;
+          align-items: center;
+          gap: 6px;
+        }
+
+        .theme-btn,
+        .language-select {
+          height: 40px;
+          border: 1px solid var(--border-subtle);
+          background: rgba(255, 255, 255, 0.06);
+          color: var(--text-main);
+          border-radius: 10px;
+        }
+
+        .theme-btn {
+          width: 40px;
+          cursor: pointer;
+          font-size: 1rem;
+        }
+
+        .language-select {
+          padding: 0 8px;
+          cursor: pointer;
+          font-weight: 700;
+        }
+
+        .language-select option {
+          background: var(--bg-secondary);
+          color: var(--text-main);
+        }
+
         .mobile-menu {
           display: none;
           flex-direction: column;
@@ -170,19 +202,40 @@ export function Navbar() {
                                     `nav-link-item ${isActive ? 'active' : ''}`
                                 }
                             >
-                                {item.label}
+                                {t(item.labelKey)}
                             </NavLink>
                         ))}
                     </nav>
 
                     <div className="nav-actions">
+                        <div className="preference-controls">
+                            <button
+                                type="button"
+                                className="theme-btn"
+                                onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+                                aria-label={theme === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему'}
+                                title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+                            >
+                                {theme === 'dark' ? '☀️' : '🌙'}
+                            </button>
+                            <select
+                                className="language-select"
+                                value={language}
+                                onChange={(event) => setLanguage(event.target.value)}
+                                aria-label="Language"
+                            >
+                                <option value="ru">RU</option>
+                                <option value="en">EN</option>
+                                <option value="uz">UZ</option>
+                            </select>
+                        </div>
                         <button
                             type="button"
                             className="btn btn-ghost cart-btn"
                             onClick={openCart}
                             aria-label="Открыть корзину"
                         >
-                            🛒 <span className="desktop-only-action">Корзина</span>
+                            🛒 <span className="desktop-only-action">{t('cart')}</span>
                             {cartCount > 0 && <span className="cart-badge">{cartCount}</span>}
                         </button>
 
@@ -235,7 +288,7 @@ export function Navbar() {
                                 `nav-link-item ${isActive ? 'active' : ''}`
                             }
                         >
-                            {item.label}
+                            {t(item.labelKey)}
                         </NavLink>
                     ))}
 

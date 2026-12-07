@@ -37,7 +37,7 @@ const ADVANTAGES = [
 ]
 
 export function HomePage() {
-    const { products, addToCart, openProductModal } = useStore()
+    const { products, addToCart, openProductModal, t } = useStore()
     const [heroIndex, setHeroIndex] = useState(0)
 
     const featured = products.slice(0, 4)
@@ -220,9 +220,9 @@ export function HomePage() {
             <section className="hero-section">
                 <div className="container hero-grid">
                     <div className="stagger-item">
-                        <span className="badge-pill">✨ Флагманы 2026 уже в наличии</span>
+                        <span className="badge-pill">✨ {t('heroBadge')}</span>
                         <h1 className="hero-title">
-                            Будущее в твоей ладони — <span className="gradient-text">telefomagazin</span>
+                            {t('heroTitle')} — <span className="gradient-text">telefomagazin</span>
                         </h1>
                         <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem', maxWidth: 560, margin: '0 0 28px' }}>
                             Премиальный магазин смартфонов нового поколения. Официальные устройства Apple, Samsung,
@@ -231,7 +231,7 @@ export function HomePage() {
 
                         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14 }}>
                             <Link to="/catalog" className="btn btn-primary" style={{ padding: '14px 26px', fontSize: '1rem' }}>
-                                Открыть каталог →
+                                {t('openCatalog')} →
                             </Link>
                             <Link to="/deals" className="btn btn-ghost" style={{ padding: '14px 26px', fontSize: '1rem' }}>
                                 🔥 Акции и Trade-In
@@ -283,7 +283,7 @@ export function HomePage() {
                                         style={{ flex: 1 }}
                                         onClick={() => addToCart(heroPhone)}
                                     >
-                                        В корзину
+                                        {t('addCart')}
                                     </button>
                                     <button
                                         type="button"
@@ -326,7 +326,7 @@ export function HomePage() {
                 <div className="container">
                     <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 16, marginBottom: 32 }}>
                         <div>
-                            <h2 className="section-title">Популярные <span className="gradient-text">смартфоны</span></h2>
+                            <h2 className="section-title">{t('popular')} <span className="gradient-text">{t('smartphones')}</span></h2>
                             <p className="section-subtitle">
                                 Самые востребованные модели недели. Нажмите на карточку, чтобы прочитать комментарии покупателей.
                             </p>

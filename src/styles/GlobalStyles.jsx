@@ -22,6 +22,44 @@ export function GlobalStyles() {
         --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
       }
 
+      :root[data-theme='light'] {
+        --bg-primary: #eef2ff;
+        --bg-secondary: #ffffff;
+        --bg-card: rgba(255, 255, 255, 0.86);
+        --bg-card-hover: rgba(248, 250, 252, 0.98);
+        --border-subtle: rgba(71, 85, 105, 0.18);
+        --border-glow: rgba(99, 102, 241, 0.55);
+        --text-main: #0f172a;
+        --text-muted: #64748b;
+        --shadow-glow: 0 20px 60px -15px rgba(99, 102, 241, 0.22);
+      }
+
+      :root[data-theme='light'] .nav-header {
+        background: rgba(255, 255, 255, 0.82);
+        border-bottom-color: rgba(71, 85, 105, 0.12);
+      }
+
+      :root[data-theme='light'] .app-shell {
+        background:
+          radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.12), transparent 36%),
+          radial-gradient(circle at 88% 18%, rgba(6, 182, 212, 0.10), transparent 34%),
+          radial-gradient(circle at 50% 85%, rgba(168, 85, 247, 0.08), transparent 40%),
+          var(--bg-primary);
+      }
+
+      :root[data-theme='light'] .gradient-text {
+        background: linear-gradient(135deg, #1e1b4b 0%, #4f46e5 48%, #0891b2 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      :root[data-theme='light'] .field-input,
+      :root[data-theme='light'] .language-select,
+      :root[data-theme='light'] .theme-btn {
+        background: rgba(255, 255, 255, 0.82);
+      }
+
       *, *::before, *::after {
         box-sizing: border-box;
       }

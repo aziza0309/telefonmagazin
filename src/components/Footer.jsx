@@ -4,7 +4,7 @@ import { useStore } from '../context/storeContextCore'
 const CURRENT_YEAR = new Date().getFullYear()
 
 export function Footer() {
-    const { isAdmin, openLoginModal } = useStore()
+    const { isAdmin } = useStore()
 
     return (
         <>
@@ -77,7 +77,7 @@ export function Footer() {
                             <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12 }}>
                                 <span className="brand-icon">📱</span>
                                 <strong style={{ fontSize: '1.2rem' }} className="gradient-text">
-                                    telefomagazin
+                                    telefomagazinb
                                 </strong>
                             </div>
                             <p style={{ color: 'var(--text-muted)', margin: 0, fontSize: '0.92rem', maxWidth: 320 }}>
@@ -109,27 +109,20 @@ export function Footer() {
                         <div>
                             <h4 className="footer-title">Управление</h4>
                             <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', margin: '0 0 14px' }}>
-                                Работает на localhost. Доступ для администратора магазина:
+                                Управляйте товарами и отзывами магазина через панель администратора.
                             </p>
-                            {isAdmin ? (
-                                <Link to="/admin" className="btn btn-primary" style={{ padding: '10px 16px' }}>
-                                    ⚙️ Открыть админ-панель
-                                </Link>
-                            ) : (
-                                <button
-                                    type="button"
-                                    className="btn btn-ghost"
-                                    onClick={openLoginModal}
-                                    style={{ padding: '10px 16px' }}
-                                >
-                                    🔐 Вход администратора
-                                </button>
-                            )}
+                            <Link
+                                to="/admin"
+                                className={`btn ${isAdmin ? 'btn-primary' : 'btn-ghost'}`}
+                                style={{ padding: '10px 16px' }}
+                            >
+                                ⚙️ {isAdmin ? 'Открыть админ-панель' : 'Вход администратора'}
+                            </Link>
                         </div>
                     </div>
 
                     <div className="footer-bottom">
-                        <span>© {CURRENT_YEAR} telefomagazin. Все права защищены.</span>
+                        <span>© {CURRENT_YEAR} telefomagazinb. Все права защищены.</span>
                         <span>Поддержка: +998 (90) 123-45-67 • Ежедневно 09:00 – 22:00</span>
                     </div>
                 </div>

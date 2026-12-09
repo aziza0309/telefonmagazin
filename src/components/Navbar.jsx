@@ -189,7 +189,7 @@ export function Navbar() {
                 <div className="container nav-inner">
                     <Link to="/" className="brand-logo" onClick={() => setMobileOpen(false)}>
                         <span className="brand-icon">📱</span>
-                        <span className="gradient-text">telefomagazin</span>
+                        <span className="gradient-text">telefomagazinb</span>
                     </Link>
 
                     <nav className="nav-links" aria-label="Основная навигация">

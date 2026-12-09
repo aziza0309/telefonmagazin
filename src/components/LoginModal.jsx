@@ -146,7 +146,7 @@ export function LoginModal() {
                     </span>
 
                     <h2 style={{ margin: '0 0 8px', fontSize: '1.6rem' }}>
-                        Вход в <span className="gradient-text">telefomagazin</span>
+                        Вход в <span className="gradient-text">telefomagazinb</span>
                     </h2>
                     <p style={{ margin: '0 0 22px', color: 'var(--text-muted)', fontSize: '0.92rem' }}>
                         Введите логин и пароль для управления товарами, ценами и комментариями.

@@ -103,4 +103,7 @@ function localProductsApiPlugin() {
 
 export default defineConfig({
   plugins: [react(), localProductsApiPlugin()],
+  server: {
+    host: '127.0.0.1',
+  },
 })
